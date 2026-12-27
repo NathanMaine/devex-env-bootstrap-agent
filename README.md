@@ -28,5 +28,5 @@ A CLI that:
 ## Example
 
 ```bash
-python src/main.py --project-path demo_project --output-dir out
+python -m src.main --project-path . --output-dir out
 ```
