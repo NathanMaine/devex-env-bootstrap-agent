@@ -4,6 +4,24 @@ Setting up a new work computer for a programmer usually takes days of installing
 This AI acts like a wizard that installs everything automatically in minutes,
 so the new hire can start working on day one.
 
+<!-- current-status:start -->
+## Current status (2026-12-27)
+
+**Changed in this update**
+
+- The run command in this README now starts the program as a module, on a folder that exists.
+- Updated `.gitignore`.
+
+**Checked**
+
+- Python 3.12 on macOS: dependencies install, and the command writes `bootstrap.sh` and `ONBOARDING.md`.
+
+**Not checked**
+
+- This repository has no automated tests.
+- The generated `bootstrap.sh` was not run.
+<!-- current-status:end -->
+
 ## What This Is
 
 A CLI that:
