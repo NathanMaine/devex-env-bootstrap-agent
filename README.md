@@ -5,7 +5,9 @@ This AI acts like a wizard that installs everything automatically in minutes,
 so the new hire can start working on day one.
 
 <!-- current-status:start -->
-## Current status (2026-12-27)
+## Current status
+
+Last update applied: 2026-12-27.
 
 **Changed in this update**
 
